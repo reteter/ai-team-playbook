@@ -161,7 +161,7 @@ adopting, so the ritual arrives with its *why*.
 | A ritual hasn't paid rent for a few sessions | Cut it | ceremony-slim, 2026-07-16 |
 | The same "hat" worn a second time | Name the persona, write its one-page contract | `docs/personas/` |
 | A scar gets promoted to a rule in **any** child project | Consider a PR to this playbook | the feedback loop |
-| A second project actually bootstraps from this playbook | Wrap the interview in a harness skill (e.g. `/bootstrap-project`) | this playbook practicing its own clause 5 |
+| A second project actually bootstraps from this playbook | Wrap the interview in a harness skill (e.g. `/bootstrap-project`) — *adopted early by owner call, 2026-07-16: the skill ships with the playbook (an owner may consciously pre-buy any trigger row; the table is a default, not a cage)* | this playbook practicing its own clause 5 |
 
 ## The bootstrap interview
 
